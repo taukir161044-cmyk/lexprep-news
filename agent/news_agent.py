@@ -188,7 +188,7 @@ def make_openai_style(url, model_env, default_model, extra=None):
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}]}
         if want_json:
             body["response_format"] = {"type": "json_object"}
-        res = post_json(url, {"authorization": "Bearer " + key, **(extra or {})}, body)
+        res = post_json(url, {"authorization": "Bearer " + key, **(extra or {})}, body, timeout=60)
         try:
             return res["choices"][0]["message"]["content"]
         except Exception:
@@ -250,10 +250,19 @@ def extract_json(text):
     return json.loads(text[a:b + 1])
 
 
-def ask(order, system, prompt, expect_json=True, search=False):
+def ask(order, system, prompt, expect_json=True, search=False, budget=540):
     """Tries the providers in [order]; returns (provider, parsed_or_text). Retries once on temporary errors."""
     last = None
+    deadline = time.time() + budget  # never let one step run forever
+    or_tried = 0
     for name in order:
+        if name.startswith("or:"):
+            or_tried += 1
+            if or_tried > 5:
+                continue  # many free models fail together; do not burn the whole budget on them
+        if time.time() > deadline:
+            last = last or RuntimeError("time budget used up")
+            break
         waits = [20] if name.startswith("or:") else [20, 45, 90, 150]  # temporary overload (503/429) is common: wait and retry
         attempt = 0
         while True:
@@ -268,7 +277,7 @@ def ask(order, system, prompt, expect_json=True, search=False):
                 code = getattr(e, "code", 0)
                 log("provider %s failed (try %d): %s" % (name, attempt + 1, str(e)[:200]))
                 temporary = code in (0, 408, 429, 500, 502, 503, 504)
-                if not temporary or attempt >= len(waits):
+                if not temporary or attempt >= len(waits) or time.time() + waits[attempt] > deadline:
                     break  # permanent error (bad key, no credit, wrong model) or out of retries: next provider
                 time.sleep(0 if FAKE else waits[attempt])
                 attempt += 1
@@ -379,7 +388,7 @@ def compile_period(kind, days, order, now):
     try:
         lines = "\n".join("[%d] %s — %s" % (i, it["title"], it["summary"][:120]) for i, (_, it) in enumerate(pool))
         _, res = ask(order, SYSTEM, "নিচের %d টি খবর থেকে পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ %d টি বাছাই করো (একই বিষয়ের পুনরাবৃত্তি বাদ)। "
-                     'শুধু JSON: {"pick":[নম্বর]}\n\n%s' % (len(pool), want, lines))
+                     'শুধু JSON: {"pick":[নম্বর]}\n\n%s' % (len(pool), want, lines), budget=120)
         got = [i for i in res.get("pick", []) if isinstance(i, int) and 0 <= i < len(pool)]
         if len(got) >= 5:
             pick = list(dict.fromkeys(got))[:want]
@@ -439,7 +448,7 @@ def main():
     verified, notes = False, ""
     others = [p for p in order if p not in dgroup] or [drafter]
     try:
-        verifier, ver = ask(others, SYSTEM, verify_prompt(draft, cands))
+        verifier, ver = ask(others, SYSTEM, verify_prompt(draft, cands), budget=240)
         for i in ver.get("bad_items", []):
             if isinstance(i, int) and 0 <= i < len(items):
                 items[i] = None
