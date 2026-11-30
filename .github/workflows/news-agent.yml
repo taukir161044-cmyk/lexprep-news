@@ -1,0 +1,59 @@
+name: news-agent
+
+on:
+  schedule:
+    - cron: "30 22 * * *"   # 04:30 Bangladesh time every day (22:30 UTC)
+  workflow_dispatch: {}      # the "Run workflow" button
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: news-agent
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect news and write the digest
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          AI_PROVIDERS: ${{ vars.AI_PROVIDERS }}
+          USE_SEARCH: ${{ vars.USE_SEARCH }}
+        run: python agent/news_agent.py
+
+      - name: Publish (pull request or direct)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ vars.PUBLISH_MODE }}
+        run: |
+          set -e
+          git config user.name "lexprep-news-bot"
+          git config user.email "lexprep-news-bot@users.noreply.github.com"
+          git add digests
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          DATE=$(TZ=Asia/Dhaka date +%F)
+          if [ "$MODE" = "direct" ]; then
+            git commit -m "digest $DATE"
+            git push
+          else
+            BR="digest/$DATE"
+            git checkout -b "$BR"
+            git commit -m "digest $DATE"
+            git push -f origin "$BR"
+            gh pr create --base "${{ github.event.repository.default_branch }}" --head "$BR" \
+              --title "দৈনিক সারাংশ $DATE" \
+              --body "AI-র বানানো দৈনিক সারাংশ। দেখে ঠিক মনে হলে Merge করুন, তাহলে অ্যাপে চলে যাবে।" || true
+          fi
