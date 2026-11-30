@@ -53,7 +53,7 @@ jobs:
           git add digests
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           DATE=$(TZ=Asia/Dhaka date +%F)
-          if [ "$MODE" = "direct" ]; then
+          if [ "$MODE" != "pr" ]; then
             git commit -m "digest $DATE"
             git push
           else
