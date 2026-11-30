@@ -2,12 +2,13 @@ name: news-agent
 
 on:
   schedule:
-    - cron: "30 22 * * *"
-  workflow_dispatch: {}
+    - cron: "30 22 * * *"   # 04:30 Bangladesh time every day (22:30 UTC)
+  workflow_dispatch: {}      # the "Run workflow" button
 
 permissions:
   contents: write
   pull-requests: write
+  models: read
 
 concurrency:
   group: news-agent
@@ -28,6 +29,13 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          OPENROUTER_MODELS: ${{ vars.OPENROUTER_MODELS }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          GITHUB_MODEL: ${{ vars.GITHUB_MODEL }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
           AI_PROVIDERS: ${{ vars.AI_PROVIDERS }}
