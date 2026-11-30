@@ -11,7 +11,8 @@ LexPrep news agent.
 AI providers rotate: the draft provider changes every day, the other one verifies, and if a provider fails
 (limit reached, error) the next one takes over. Keys come from environment variables (GitHub Secrets):
   GEMINI_API_KEY, ANTHROPIC_API_KEY      (set one or both)
-Optional: AI_PROVIDERS="gemini,anthropic"  GEMINI_MODEL  ANTHROPIC_MODEL  USE_SEARCH  MAX_CANDIDATES
+Also: OPENROUTER_MODELS="model1,model2" (each model joins the rotation), GROQ_API_KEY, OPENROUTER_API_KEY, MISTRAL_API_KEY, and GITHUB_TOKEN (provider "github", needs models: read)
+Optional: AI_PROVIDERS="gemini,anthropic,groq,github"  GEMINI_MODEL  ANTHROPIC_MODEL  USE_SEARCH  MAX_CANDIDATES
           N_BD N_INTL N_GK N_QUIZ  FAKE_AI=1 (offline test, no network)
 """
 import datetime
@@ -129,7 +130,9 @@ def collect_rss(hours=48):
 
 # ---------------------------------------------------------------- AI providers
 class ProviderError(Exception):
-    pass
+    def __init__(self, msg, code=0):
+        super().__init__(msg)
+        self.code = code
 
 
 def post_json(url, headers, body, timeout=120):
@@ -139,7 +142,7 @@ def post_json(url, headers, body, timeout=120):
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return json.loads(r.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
-        raise ProviderError("HTTP %s %s" % (e.code, e.read().decode("utf-8", "replace")[:300]))
+        raise ProviderError("HTTP %s %s" % (e.code, e.read().decode("utf-8", "replace")[:300]), e.code)
     except Exception as e:
         raise ProviderError(str(e))
 
@@ -177,15 +180,67 @@ def call_anthropic(system, prompt, want_json=True, search=False):
         raise ProviderError("empty Anthropic answer: %s" % json.dumps(res)[:200])
 
 
-CALLERS = {"gemini": call_gemini, "anthropic": call_anthropic}
-KEYS = {"gemini": "GEMINI_API_KEY", "anthropic": "ANTHROPIC_API_KEY"}
+def make_openai_style(url, model_env, default_model, extra=None):
+    """Groq, GitHub Models, OpenRouter, Mistral... all speak the same chat-completions format."""
+    def call(system, prompt, want_json=True, search=False, _env=None):
+        key = os.environ[_env]
+        body = {"model": os.environ.get(model_env) or default_model, "temperature": 0.3,
+                "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}]}
+        if want_json:
+            body["response_format"] = {"type": "json_object"}
+        res = post_json(url, {"authorization": "Bearer " + key, **(extra or {})}, body)
+        try:
+            return res["choices"][0]["message"]["content"]
+        except Exception:
+            raise ProviderError("empty answer: %s" % json.dumps(res)[:200])
+    return call
+
+
+def _wrap(fn, env):
+    return lambda system, prompt, want_json=True, search=False: fn(system, prompt, want_json, search, _env=env)
+
+
+CALLERS = {
+    "gemini": call_gemini,
+    "anthropic": call_anthropic,
+    "groq": _wrap(make_openai_style("https://api.groq.com/openai/v1/chat/completions", "GROQ_MODEL", "llama-3.3-70b-versatile"), "GROQ_API_KEY"),
+    "github": _wrap(make_openai_style("https://models.github.ai/inference/chat/completions", "GITHUB_MODEL", "openai/gpt-4.1-mini"), "GITHUB_TOKEN"),
+    "openrouter": _wrap(make_openai_style("https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_MODEL", "meta-llama/llama-3.3-70b-instruct:free"), "OPENROUTER_API_KEY"),
+    "mistral": _wrap(make_openai_style("https://api.mistral.ai/v1/chat/completions", "MISTRAL_MODEL", "mistral-small-latest"), "MISTRAL_API_KEY"),
+}
+KEYS = {"gemini": "GEMINI_API_KEY", "anthropic": "ANTHROPIC_API_KEY", "groq": "GROQ_API_KEY", "github": "GITHUB_TOKEN",
+        "openrouter": "OPENROUTER_API_KEY", "mistral": "MISTRAL_API_KEY"}
+
+
+def available_groups():
+    want = [p.strip() for p in (os.environ.get("AI_PROVIDERS") or "gemini,anthropic,groq,github,openrouter").split(",") if p.strip()]
+    if FAKE:
+        return [["fake_a"], ["fake_b"]]
+    out = []
+    for p in want:
+        if p in CALLERS and os.environ.get(KEYS[p]):
+            if p == "openrouter":
+                models = os.environ.get("OPENROUTER_MODELS") or OPENROUTER_DEFAULT_MODELS
+                out.append(["or:" + m.strip() for m in models.split(",") if m.strip()])
+            else:
+                out.append([p])
+    return out
 
 
 def available_providers():
-    want = [p.strip() for p in (os.environ.get("AI_PROVIDERS") or "gemini,anthropic").split(",") if p.strip()]
-    if FAKE:
-        return ["fake_a", "fake_b"]
-    return [p for p in want if p in CALLERS and os.environ.get(KEYS[p])]
+    return [n for g in available_groups() for n in g]
+
+
+def get_caller(name):
+    """'or:<model>' = one OpenRouter model, so one OpenRouter key can rotate over many models."""
+    if name.startswith("or:"):
+        model = name[3:]
+        base = make_openai_style("https://openrouter.ai/api/v1/chat/completions", "_UNUSED_", model)
+        return _wrap(base, "OPENROUTER_API_KEY")
+    return CALLERS[name]
+
+
+OPENROUTER_DEFAULT_MODELS = "meta-llama/llama-3.3-70b-instruct:free,deepseek/deepseek-chat-v3-0324:free,mistralai/mistral-small-3.2-24b-instruct:free"
 
 
 def extract_json(text):
@@ -199,17 +254,24 @@ def ask(order, system, prompt, expect_json=True, search=False):
     """Tries the providers in [order]; returns (provider, parsed_or_text). Retries once on temporary errors."""
     last = None
     for name in order:
-        for attempt in range(2):
+        waits = [20] if name.startswith("or:") else [20, 45, 90, 150]  # temporary overload (503/429) is common: wait and retry
+        attempt = 0
+        while True:
             try:
                 if name.startswith("fake"):
                     text = fake_answer(prompt)
                 else:
-                    text = CALLERS[name](system, prompt, want_json=expect_json, search=search)
+                    text = get_caller(name)(system, prompt, want_json=expect_json, search=search)
                 return name, (extract_json(text) if expect_json else text)
             except (ProviderError, ValueError, json.JSONDecodeError) as e:
                 last = e
+                code = getattr(e, "code", 0)
                 log("provider %s failed (try %d): %s" % (name, attempt + 1, str(e)[:200]))
-                time.sleep(4 * (attempt + 1))
+                temporary = code in (0, 408, 429, 500, 502, 503, 504)
+                if not temporary or attempt >= len(waits):
+                    break  # permanent error (bad key, no credit, wrong model) or out of retries: next provider
+                time.sleep(0 if FAKE else waits[attempt])
+                attempt += 1
     raise RuntimeError("all providers failed: %s" % last)
 
 
@@ -289,6 +351,10 @@ def clean(draft, cands):
     return items, quiz
 
 
+def drafter_first(order, dgroup):
+    return order
+
+
 def load_days(dates):
     out = []
     for d in dates:
@@ -361,13 +427,17 @@ def main():
     log("candidates:", len(cands))
 
     # the draft provider rotates by day; the other ones verify and are the fallback
-    start = now.toordinal() % len(providers)
-    order = providers[start:] + providers[:start]
+    groups = available_groups()
+    start = now.toordinal() % len(groups)  # rotate over providers; OpenRouter's many models count as ONE provider
+    groups = groups[start:] + groups[:start]
+    order = [n for g in groups for n in g]
     drafter, draft = ask(order, SYSTEM, draft_prompt(cands, today))
+    dgroup = next(g for g in groups if drafter in g)
+    order = list(drafter_first(order, dgroup))
     items, quiz = clean(draft, cands)
 
     verified, notes = False, ""
-    others = [p for p in order if p != drafter] or [drafter]
+    others = [p for p in order if p not in dgroup] or [drafter]
     try:
         verifier, ver = ask(others, SYSTEM, verify_prompt(draft, cands))
         for i in ver.get("bad_items", []):
