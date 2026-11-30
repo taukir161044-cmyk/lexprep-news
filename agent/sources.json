@@ -1,0 +1,15 @@
+{
+  "note": "RSS feeds the agent reads. Add or remove lines; a feed that fails is skipped. hint: BD = Bangladesh, INTL = international, LAW = law and justice.",
+  "feeds": [
+    {"name": "Prothom Alo (বাংলা)", "url": "https://www.prothomalo.com/feed", "hint": "BD"},
+    {"name": "Prothom Alo English", "url": "https://en.prothomalo.com/feed", "hint": "BD"},
+    {"name": "The Daily Star", "url": "https://www.thedailystar.net/frontpage/rss.xml", "hint": "BD"},
+    {"name": "The Daily Star - Law & Our Rights", "url": "https://www.thedailystar.net/law-our-rights/rss.xml", "hint": "LAW"},
+    {"name": "Dhaka Tribune", "url": "https://www.dhakatribune.com/feed", "hint": "BD"},
+    {"name": "bdnews24", "url": "https://bdnews24.com/rss.xml", "hint": "BD"},
+    {"name": "BSS", "url": "https://www.bssnews.net/rss", "hint": "BD"},
+    {"name": "UN News", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "hint": "INTL"},
+    {"name": "BBC World", "url": "http://feeds.bbci.co.uk/news/world/rss.xml", "hint": "INTL"},
+    {"name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "hint": "INTL"}
+  ]
+}
