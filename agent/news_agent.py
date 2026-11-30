@@ -30,11 +30,11 @@ OUT_DIR = os.path.join(ROOT, "digests")
 UA = {"User-Agent": "Mozilla/5.0 (LexPrepNewsAgent; +https://github.com)"}
 BDT = datetime.timezone(datetime.timedelta(hours=6))
 
-N_BD = int(os.environ.get("N_BD", "5"))
-N_INTL = int(os.environ.get("N_INTL", "4"))
-N_GK = int(os.environ.get("N_GK", "3"))
-N_QUIZ = int(os.environ.get("N_QUIZ", "10"))
-MAX_CANDIDATES = int(os.environ.get("MAX_CANDIDATES", "90"))
+N_BD = int(os.environ.get("N_BD") or "5")
+N_INTL = int(os.environ.get("N_INTL") or "4")
+N_GK = int(os.environ.get("N_GK") or "3")
+N_QUIZ = int(os.environ.get("N_QUIZ") or "10")
+MAX_CANDIDATES = int(os.environ.get("MAX_CANDIDATES") or "90")
 FAKE = os.environ.get("FAKE_AI") == "1"
 
 
@@ -146,7 +146,7 @@ def post_json(url, headers, body, timeout=120):
 
 def call_gemini(system, prompt, want_json=True, search=False):
     key = os.environ["GEMINI_API_KEY"]
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    model = (os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash")
     body = {
         "systemInstruction": {"parts": [{"text": system}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -166,7 +166,7 @@ def call_gemini(system, prompt, want_json=True, search=False):
 
 def call_anthropic(system, prompt, want_json=True, search=False):
     key = os.environ["ANTHROPIC_API_KEY"]
-    model = os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5")
+    model = (os.environ.get("ANTHROPIC_MODEL") or "claude-haiku-5-5")
     res = post_json("https://api.anthropic.com/v1/messages",
                     {"x-api-key": key, "anthropic-version": "2023-06-01"},
                     {"model": model, "max_tokens": 6000, "system": system,
@@ -182,7 +182,7 @@ KEYS = {"gemini": "GEMINI_API_KEY", "anthropic": "ANTHROPIC_API_KEY"}
 
 
 def available_providers():
-    want = [p.strip() for p in os.environ.get("AI_PROVIDERS", "gemini,anthropic").split(",") if p.strip()]
+    want = [p.strip() for p in (os.environ.get("AI_PROVIDERS") or "gemini,anthropic").split(",") if p.strip()]
     if FAKE:
         return ["fake_a", "fake_b"]
     return [p for p in want if p in CALLERS and os.environ.get(KEYS[p])]
@@ -342,6 +342,7 @@ def main():
     today = now.strftime("%Y-%m-%d")
     providers = available_providers()
     if not providers:
+        log("Keys seen: GEMINI_API_KEY=%s ANTHROPIC_API_KEY=%s AI_PROVIDERS=%r" % (bool(os.environ.get("GEMINI_API_KEY")), bool(os.environ.get("ANTHROPIC_API_KEY")), os.environ.get("AI_PROVIDERS")))
         log("No AI key found. Set GEMINI_API_KEY and/or ANTHROPIC_API_KEY as repository secrets.")
         return 1
     cands = collect_rss()
