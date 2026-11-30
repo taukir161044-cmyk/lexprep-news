@@ -31,11 +31,11 @@ OUT_DIR = os.path.join(ROOT, "digests")
 UA = {"User-Agent": "Mozilla/5.0 (LexPrepNewsAgent; +https://github.com)"}
 BDT = datetime.timezone(datetime.timedelta(hours=6))
 
-N_BD = int(os.environ.get("N_BD") or "5")
-N_INTL = int(os.environ.get("N_INTL") or "4")
-N_GK = int(os.environ.get("N_GK") or "3")
-N_QUIZ = int(os.environ.get("N_QUIZ") or "10")
-MAX_CANDIDATES = int(os.environ.get("MAX_CANDIDATES") or "90")
+N_BD = int(os.environ.get("N_BD") or "10")
+N_INTL = int(os.environ.get("N_INTL") or "6")
+N_GK = int(os.environ.get("N_GK") or "5")
+N_QUIZ = int(os.environ.get("N_QUIZ") or "15")
+MAX_CANDIDATES = int(os.environ.get("MAX_CANDIDATES") or "150")
 FAKE = os.environ.get("FAKE_AI") == "1"
 
 
@@ -153,7 +153,7 @@ def call_gemini(system, prompt, want_json=True, search=False):
     body = {
         "systemInstruction": {"parts": [{"text": system}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.3},
+        "generationConfig": {"temperature": 0.3, "maxOutputTokens": 32000},
     }
     if search:
         body["tools"] = [{"google_search": {}}]
@@ -172,7 +172,7 @@ def call_anthropic(system, prompt, want_json=True, search=False):
     model = (os.environ.get("ANTHROPIC_MODEL") or "claude-haiku-5-5")
     res = post_json("https://api.anthropic.com/v1/messages",
                     {"x-api-key": key, "anthropic-version": "2023-06-01"},
-                    {"model": model, "max_tokens": 6000, "system": system,
+                    {"model": model, "max_tokens": 16000, "system": system,
                      "messages": [{"role": "user", "content": prompt}]})
     try:
         return "".join(b.get("text", "") for b in res["content"] if b.get("type") == "text")
@@ -485,11 +485,11 @@ def main():
     except Exception as e:
         log("compilation skipped:", e)
     comps = sorted((fn[:-5] for fn in os.listdir(OUT_DIR) if re.fullmatch(r"\d{4}-\d{2}-\d{2}-(weekly|monthly)\.json", fn)), reverse=True)
-    for old in dates[60:]:
+    for old in dates[400:]:
         os.remove(os.path.join(OUT_DIR, old + ".json"))
     for old in comps[24:]:
         os.remove(os.path.join(OUT_DIR, old + ".json"))
-    dates, comps = dates[:60], comps[:24]
+    dates, comps = dates[:400], comps[:24]
     with open(os.path.join(OUT_DIR, "index.json"), "w", encoding="utf-8") as f:
         json.dump({"updated": now.isoformat(timespec="minutes"), "dates": dates, "compilations": comps}, f, ensure_ascii=False, indent=1)
     log("written", today, "items:", len(items), "quiz:", len(quiz))
