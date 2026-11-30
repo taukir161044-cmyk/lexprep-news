@@ -146,7 +146,7 @@ def post_json(url, headers, body, timeout=120):
 
 def call_gemini(system, prompt, want_json=True, search=False):
     key = os.environ["GEMINI_API_KEY"]
-    model = (os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash")
+    model = (os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash")
     body = {
         "systemInstruction": {"parts": [{"text": system}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
