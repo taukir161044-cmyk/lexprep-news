@@ -1,0 +1,445 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-03T06:23+06:00",
+ "verified": false,
+ "drafted_by": "or:openrouter/free",
+ "verified_by": "",
+ "notes": "",
+ "items": [
+  {
+   "cat": "BD",
+   "title": "US Supreme Court অ্যাসল্ট-স্টাইল রাইফেল নিষিদ্ধকরণ শুনছে",
+   "summary": "আদালত AR-15-এর মতো রাইফেল নিষিদ্ধ করা সংবিধানসম্মত কি না তা নিয়ে যুক্তি শুনছে।",
+   "why": "মার্কিন যুক্তরাষ্ট্রের অস্ত্র আইন ও গণহত্যা-প্রতিরোধ নীতির জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "US Congress Epstein files bill পাস",
+   "summary": "কংগ্রেস নতুন আইন পাস করেছে, যা DOJ থেকে তথ্য নিশ্চিত করতে জবাবদিহি ও ন্যায়বিচারের বিষয়টি তুলে ধরে।",
+   "why": "আইনি জবাবদিহি ও তথ্যপ্রাপ্তির উদাহরণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "US Senate Epstein transparency bill Trump-এর টেবিলে",
+   "summary": "সিনেট নতুন বিল পাঠিয়েছে, যা Jeffrey Epstein-সংক্রান্ত ফাইল প্রবেশাধিকারের নতুন পথ তৈরি করবে।",
+   "why": "সংসদীয় প্রক্রিয়া ও তথ্যপ্রাপ্তির অধিকারের জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "India-এর সংসদ বড় করার পরিকল্পনা",
+   "summary": "India-এর delimitation নির্বাচনী সীমানা পুনর্বিন্যাস করবে এবং জনসংখ্যা ও ফেডারেল ভারসাম্য পরীক্ষা করবে।",
+   "why": "নির্বাচনী আইন ও প্রতিনিধিত্ব ব্যবস্থার জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "Paraguay-এর সাবেক প্রথম মহিলার বিরুদ্ধে অর্থ পাচার অভিযোগ",
+   "summary": "প্রসিকিউটররা Leticia Ocampos ও তাঁর স্বামী Santiago Peña-কে $350,000 summer home-এর দিকে নির্দেশিত করার অভিযোগ করেছেন।",
+   "why": "আর্থিক অপরাধ ও আইনি জবাবদিহির উদাহরণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "US court Epstein estate থেকে $35m payout অনুমোদন",
+   "summary": "আদালত $35m ক্ষতিপূরণ অনুমোদন করেছে, যা 2024 সালের মামলার সমাপ্তি টানে।",
+   "why": "ক্ষতিগ্রস্তদের ক্ষতিপূরণ ও আদালতের ভূমিকার উদাহরণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-court-approves-35m-payout-from-epstein-estate-to-victims?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "Bernie Sanders AI-কে জাতীয় জরুরি অবস্থা বলেন",
+   "summary": "মার্কিন সিনেটর AI-র ঝুঁকি, চাকরি ও critical infrastructure-এর জন্য guardrails দাবি করেছেন।",
+   "why": "প্রযুক্তি নীতি ও ভবিষ্যৎ আইন প্রণয়নের জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "US parents Google-এর স্কুলে Gemini AI সরানোর মামলা",
+   "summary": "অভিভাবকরা অভিযোগ করেন Gemini AI শিক্ষার্থীদের critical thinking-এর ক্ষতি করে; Google দাবিগুলো বিবেচনা করবে বলে জানিয়েছে।",
+   "why": "শিক্ষা প্রযুক্তি ও দায়বদ্ধতার উদাহরণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "US-এর নতুন Arctic strategy খসড়া",
+   "summary": "খসড়া পরিকল্পনা Canada, UK ও অন্যান্য মিত্রদের অঞ্চলে security spending বাড়াতে চাপ দেবে।",
+   "why": "নিরাপত্তা নীতি ও মিত্রতা-ভিত্তিক কূটনীতির জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "Trump administration Syria-কে military assistance অনুমোদন",
+   "summary": "মার্কিন প্রশাসন Syria-কে সামরিক সহায়তা দেওয়ার পথ খুলে দিয়েছে, যা সম্পর্ক উন্নতির লক্ষণ।",
+   "why": "বিদেশ নীতি ও সামরিক সহায়তার উদাহরণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Rubio: Ukraine war NATO territory-তে ছড়ানোর ঝুঁকি",
+   "summary": "মার্কিন secretary of state Marco Rubio Brussels-এ NATO summit-এ সতর্ক করেন যে hostile actions NATO territory-তে ছড়াতে পারে।",
+   "why": "ইউরোপ ও NATO নিরাপত্তার জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "EU force Arabian Sea-তে Russian shadow fleet ship-এ boarding",
+   "summary": "EU force একটি সন্দেহভাজন Russian 'shadow fleet' ship-এ উঠেছে। BBC Verify-এর shipping data analysis-এ দেখা গেছে tanker-এর Iran-এর সঙ্গে longstanding links রয়েছে।",
+   "why": "নিষেধাজ্ঞা, জ্বালানি পরিবহন ও সমুদ্র নিরাপত্তার জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Guterres Gaza peace-এ বাধা তুলে ধরেন",
+   "summary": "UN Secretary-General Antonio Guterres বলেন Israel-এর resistance-এর মধ্যে Gaza-তে অগ্রগতি কঠিন।",
+   "why": "UN ও মধ্যপ্রাচ্য শান্তি প্রক্রিয়ার জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_guterres-highlights-ongoing-obstacles-to-gaza-peace-021226?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Kim-এর প্রথম state visit-এ North Korea ও China ঘনিষ্ঠ সম্পর্কের প্রতিশ্রুতি",
+   "summary": "North Korea ও China Kim-এর প্রথম রাষ্ট্রীয় সফরে ঘনিষ্ঠ সম্পর্কের প্রতিশ্রুতি দিয়েছে।",
+   "why": "পূর্ব এশিয়া কূটনীতি ও নিরাপত্তার জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Lebanon Syrian general-কে France-এ প্রত্যর্পণ",
+   "summary": "Lebanon Bassam al-Hassan-কে France-এ প্রত্যর্পণ করেছে 2013 সালের sarin attacks-এ alleged complicity-র জন্য।",
+   "why": "আন্তর্জাতিক আইনি সহযোগিতা ও যুদ্ধাপরাধের উদাহরণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Indonesia’s Papua-তে প্রাণহানি",
+   "summary": "Independence day tension-এর মধ্যে Indonesia’s Papua region-এ অন্তত 17 জন নিহত হয়েছেন।",
+   "why": "আঞ্চলিক সংঘাত ও রাষ্ট্রীয় নিরাপত্তার জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_violence-erupts-amid-indonesias-papua-independence-021226?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "GK",
+   "title": "Achraf Hakimi ও Temwa Chawinga African Player of the Year",
+   "summary": "Achraf Hakimi ও Temwa Chawinga 2026 African Player of the Year awards জিতেছেন। Hakimi পরপর পুরস্কার জিতেছেন; Morocco Men's National Coach ও Team of the Year honours জিতেছে।",
+   "why": "ফুটবল পুরস্কার ও আন্তর্জাতিক খেলার জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "GK",
+   "title": "Chinese cuisine UNESCO cultural heritage status পেল",
+   "summary": "Lanzhou beef noodles, fermented tofu ও steamed buns তৈরির কৌশল China-এর submission-এর অংশ ছিল।",
+   "why": "সাংস্কৃতিক ঐতিহ্য স্বীকৃতির উদাহরণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "GK",
+   "title": "UNESCO Jerusalem bread-কে Palestinian cultural heritage স্বীকৃতি",
+   "summary": "UNESCO Jerusalem-এর traditional sesame bread-কে Palestinian intangible cultural heritage হিসেবে স্বীকৃতি দিয়েছে।",
+   "why": "সাংস্কৃতিক ঐতিহ্য ও আন্তর্জাতিক স্বীকৃতির জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/unesco-recognises-jerusalem-bread-as-palestinian-cultural-heritage?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "GK",
+   "title": "MLB lockout শুরু",
+   "summary": "Owners ও players' union collective bargaining agreement-এ সম্মত না হওয়ায় 2027 Major League Baseball season-এর শুরু অনিশ্চিত।",
+   "why": "খেলার প্রশাসনিক লকআউট ও শ্রম চুক্তির উদাহরণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "GK",
+   "title": "Warren Buffett মারা যান 96 বছর বয়সে",
+   "summary": "বিলিয়নিয়ার বিনিয়োগকারী Warren Buffett 96 বছর বয়সে মারা যান। Forbes অনুযায়ী তিনি পৃথিবীর সপ্তম-ধনী ছিলেন এবং সম্পদের বড় অংশ দানের প্রতিশ্রুতি দিয়েছিলেন।",
+   "why": "অর্থনীতি, বিনিয়োগ ও দানশীলতার জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "US Supreme Court কোন বিষয়ে যুক্তি শুনছে?",
+   "options": [
+    "Epstein files bill",
+    "AR-15 ধরনের অ্যাসল্ট-স্টাইল রাইফেল নিষিদ্ধকরণ",
+    "Saudi Arabia-এর সঙ্গে পারমাণবিক চুক্তি",
+    "Arctic strategy"
+   ],
+   "answer": 1,
+   "explanation": "সূত্র অনুযায়ী আদালত AR-15-এর মতো রাইফেল নিষিদ্ধ করা সংবিধানসম্মত কি না তা নিয়ে যুক্তি শুনছে।"
+  },
+  {
+   "q": "India-এর delimitation কী পুনর্বিন্যাস করবে?",
+   "options": [
+    "সাংস্কৃতিক ঐতিহ্য",
+    "সামরিক সহায়তা",
+    "নির্বাচনী সীমানা",
+    "AI জাতীয় জরুরি অবস্থা"
+   ],
+   "answer": 2,
+   "explanation": "সূত্র অনুযায়ী India-এর delimitation electoral boundaries পুনর্বিন্যাস করবে।"
+  },
+  {
+   "q": "Chinese cuisine UNESCO স্বীকৃতিতে কোন কৌশল অন্তর্ভুক্ত?",
+   "options": [
+    "Lanzhou beef noodles, fermented tofu ও steamed buns",
+    "Jerusalem traditional sesame bread",
+    "jabana coffee",
+    "Arctic strategy"
+   ],
+   "answer": 0,
+   "explanation": "সূত্র অনুযায়ী Lanzhou beef noodles, fermented tofu ও steamed buns তৈরির কৌশল China-এর submission-এর অংশ।"
+  },
+  {
+   "q": "2026 African Player of the Year awards-এ কারা জিতেছেন?",
+   "options": [
+    "Marco Rubio ও Antonio Guterres",
+    "Achraf Hakimi ও Temwa Chawinga",
+    "Warren Buffett ও Jensen Huang",
+    "Bassam al-Hassan ও Kim Jong Un"
+   ],
+   "answer": 1,
+   "explanation": "সূত্র অনুযায়ী Achraf Hakimi ও Temwa Chawinga 2026 African Player of the Year awards জিতেছেন।"
+  },
+  {
+   "q": "MLB lockout শুরু হয়েছে কেন?",
+   "options": [
+    "collective bargaining agreement-এ সম্মতি ব্যর্থতা",
+    "UNESCO cultural heritage status",
+    "US-Syria military assistance",
+    "African Player of the Year awards"
+   ],
+   "answer": 0,
+   "explanation": "সূত্র অনুযায়ী owners ও players' union collective bargaining agreement-এ সম্মত না হওয়ায় MLB lockout শুরু হয়েছে।"
+  },
+  {
+   "q": "Nvidia conference-এ unannounced appearance করেন কে?",
+   "options": [
+    "Marco Rubio",
+    "Jensen Huang",
+    "Antonio Guterres",
+    "Warren Buffett"
+   ],
+   "answer": 1,
+   "explanation": "সূত্র অনুযায়ী Nvidia CEO Jensen Huang unannounced appearance করেছেন।"
+  },
+  {
+   "q": "Warren Buffett কত বছর বয়সে মারা যান?",
+   "options": [
+    "96",
+    "99",
+    "105",
+    "47"
+   ],
+   "answer": 0,
+   "explanation": "সূত্র অনুযায়ী Warren Buffett 96 বছর বয়সে মারা যান।"
+  },
+  {
+   "q": "UK কোন বিষয়কে 'Russia's answer' হিসেবে sanction করতে যাচ্ছে?",
+   "options": [
+    "Starlink",
+    "Epstein files",
+    "Arctic strategy",
+    "shadow fleet"
+   ],
+   "answer": 0,
+   "explanation": "সূত্র অনুযায়ী UK Russia's answer to Starlink-কে sanction করতে যাচ্ছে।"
+  },
+  {
+   "q": "Lebanon কোন Syrian general-কে France-এ প্রত্যর্পণ করেছে?",
+   "options": [
+    "Bashar al-Assad",
+    "Bassam al-Hassan",
+    "Kim Jong Un",
+    "Antonio Guterres"
+   ],
+   "answer": 1,
+   "explanation": "সূত্র অনুযায়ী Lebanon Bassam al-Hassan-কে France-এ প্রত্যর্পণ করেছে।"
+  },
+  {
+   "q": "US Senate কোন বিল Trump-এর টেবিলে পাঠিয়েছে?",
+   "options": [
+    "Arctic strategy",
+    "Epstein transparency bill",
+    "AI national emergency",
+    "African Player award"
+   ],
+   "answer": 1,
+   "explanation": "সূত্র অনুযায়ী US Senate Epstein transparency bill Trump-এর টেবিলে পাঠিয়েছে।"
+  },
+  {
+   "q": "Bernie Sanders AI-কে কী হিসেবে আখ্যায়িত করেন?",
+   "options": [
+    "সাংস্কৃতিক ঐতিহ্য",
+    "সামরিক সহায়তা",
+    "নির্বাচনী সীমানা",
+    "জাতীয় জরুরি অবস্থা"
+   ],
+   "answer": 3,
+   "explanation": "সূত্র অনুযায়ী Bernie Sanders AI-কে national emergency বলেছেন।"
+  },
+  {
+   "q": "Pentagon অনুযায়ী China কী পরীক্ষা করেছে?",
+   "options": [
+    "নতুন space-based weapon",
+    "shadow fleet ship",
+    "Jerusalem bread",
+    "Epstein files"
+   ],
+   "answer": 0,
+   "explanation": "সূত্র অনুযায়ী Pentagon বলেছে China নতুন space-based weapon পরীক্ষা করেছে।"
+  },
+  {
+   "q": "Marco Rubio কোথায় NATO summit-এ Ukraine war-এর ঝুঁকি সম্পর্কে সতর্ক করেন?",
+   "options": [
+    "Kyiv",
+    "Washington",
+    "Brussels",
+    "Beirut"
+   ],
+   "answer": 2,
+   "explanation": "সূত্র অনুযায়ী Rubio Brussels-এ NATO summit-এ কথা বলেছেন।"
+  },
+  {
+   "q": "UNESCO Jerusalem-এর কোন খাবারকে Palestinian cultural heritage হিসেবে স্বীকৃতি দিয়েছে?",
+   "options": [
+    "Lanzhou beef noodles",
+    "traditional sesame bread",
+    "fermented tofu",
+    "steamed buns"
+   ],
+   "answer": 1,
+   "explanation": "সূত্র অনুযায়ী UNESCO Jerusalem-এর traditional sesame bread-কে Palestinian intangible cultural heritage হিসেবে স্বীকৃতি দিয়েছে।"
+  },
+  {
+   "q": "Newcastle-এর জয়ে কে গোল করেন?",
+   "options": [
+    "Harvey Barnes",
+    "Jensen Huang",
+    "Antonio Guterres",
+    "Bassam al-Hassan"
+   ],
+   "answer": 0,
+   "explanation": "সূত্র অনুযায়ী Harvey Barnes double-এ Newcastle-এর জয় নিশ্চিত করেন।"
+  }
+ ]
+}
