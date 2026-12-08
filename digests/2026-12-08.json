@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T07:01+06:00",
+ "verified": true,
+ "drafted_by": "or:openrouter/free",
+ "verified_by": "gemini",
+ "notes": "১ নম্বর কুইজে দুটি সঠিক উত্তর রয়েছে (মার্কিন সেনা প্রত্যাহার ও ইউক্রেন সহায়তা বন্ধ)। ৪ নম্বর কুইজে অবাস্তব/বিকৃত শব্দ ('ভাইয়েজ নেতা') এবং ৫ নম্বর কুইজে সংসদে সরকার গঠন সম্পর্কিত তথ্য সূত্রে নেই। ৬ নম্বর কুইজে 'রাজনৈতিক দল' এবং ৭ নম্বর কুইজে প্রশ্নের বিবরণ বিকৃত ও সূত্রে নেই। ৮ নম্বর কুইজে ১০০-এর বে",
+ "items": [
+  {
+   "cat": "BD",
+   "title": "রোহিঙ্গা জেনোসাইড: আন্তর্জাতিক আদালতের রায় মানতে মিয়ানমারের প্রতি আহ্বান, জাতিসংঘে প্রস্তাব গৃহীত",
+   "summary": "রোহিঙ্গা জেনোসাইডের মামলায় আন্তর্জাতিক আদালতের রায় মানতে মিয়ানমারের প্রতি আহ্বান জানানো হয়েছে এবং জাতিসংঘে প্রস্তাব গৃহীত হয়েছে। ২০২৪ সালের এপ্রিলের পর এই প্রথম নিরাপত্তা পরিষদে মিয়ানমার নিয়ে এমন উন্মুক্ত বৈঠক হয়েছে।",
+   "why": "রায় ও জাতিসংঘ প্রস্তাবের মামলা বাংলাদেশের জন্য আইন ও বিচার দৃষ্টিকোণ থেকে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Prothom Alo (বাংলা)",
+     "url": "https://www.prothomalo.com/world/asia/lfyc5wfgub"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের",
+   "summary": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার ঘটতে পারে এবং ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের।",
+   "why": "ট্রাম্প-এর ইউক্রেন ও মার্কিন সেনা বন্ধ ও প্রত্যাহারের হুমকি বাংলাদেশের দৃষ্টিকোণে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Prothom Alo (বাংলা)",
+     "url": "https://www.prothomalo.com/world/usa/na9rbodqbu"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+   "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks ahead of a vote that would unseat Netanyahu as Israel PM.",
+   "why": "ইসরায়েলের সরকার গঠন ও বিভাগীয় সংসদের confidence vote নিয়ে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
+   "summary": "Iran's top diplomat calls for a deal that ensures 'real peace' and warns the country is prepared to fight back hard; a missile was downed over Riyadh.",
+   "why": "ইরান-ইউক্রেন যুদ্ধ ও চুক্তি চাপ নিয়ে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
+   "summary": "More than 100 states pledge to uphold rules of war at a Jordan conference; Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war.",
+   "why": "আন্তর্জাতিক সংস্থা ও চুক্তি নিয়ে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+   "summary": "The search for Malaysia Airlines jet MH370, which vanished in 2014, resumes as families cling to hope; it sparked one of the largest search operations in aviation history.",
+   "why": "মহাকাশযান খোঁড়া হয়ে যাওয়ার তদন্ত চলছে এবং এটি বিশ্ব ওয়রব ইতিহাসের বৃহত্তম খোঁড়া অপরাধ তদন্তে পরিণত হয়েছে।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+   "summary": "A fighter jet downed near Hormuz was a 'friendly fire' incident, according to the US military; the pilot ejected and was rescued by a drone boat after the F-16 was accidentally targeted by another US aircraft.",
+   "why": "যুক্তরাষ্ট্র-ইরান সীমান্তের যুদ্ধকালীন ঘটনা তদন্ত ও বৈধতা নিয়ে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "UN increases 2027 aid appeal citing Ebola and El Nino",
+   "summary": "The UN and its partners aim to reach 148 million people in 41 countries, 13 million more than this year’s target, citing Ebola and El Nino.",
+   "why": "আন্তর্জাতিক সহায়তা ও অংশগ্রহণ নিয়ে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "GK",
+   "title": "Former South African football star found murdered in Johannesburg",
+   "summary": "A former South African football star was found murdered in Johannesburg; his wife raised the alarm on his disappearance after she was unable to reach him.",
+   "why": "খেলা ও অপরাধ তদন্তে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "GK",
+   "title": "Star pitcher found guilty in MLB ‘spot-fixing’ trial",
+   "summary": "Cleveland Guardians reliever Emmanuel Clase was convicted over rigging of bets on baseball pitches in an MLB ‘spot-fixing’ trial.",
+   "why": "খেলা ও অপরাধ তদন্তে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/7/star-pitcher-found-guilty-in-mlb-spot-fixing-trial?traffic_source=rss"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "সরকার শাটডাউনে গেলে কী ঘটতে পারে?",
+   "options": [
+    "মার্কিন সেনা প্রত্যাহার",
+    "ইউক্রেন সেনা প্রত্যাহার",
+    "রোহিঙ্গা জেনোসাইড রায়",
+    "ইসরায়েল সরকার বদলা"
+   ],
+   "answer": 0,
+   "explanation": "সূত্রে বলা হয়েছে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার ঘটতে পারে।"
+  },
+  {
+   "q": "রোহিঙ্গা জেনোসাইড মামলায় কী হয়েছে?",
+   "options": [
+    "আন্তর্জাতিক আদালতের রায় মানতে মিয়ানমারের প্রতি আহ্বান",
+    "মিয়ানমার সরকার বদলা",
+    "জাতিসংঘে নতুন প্রস্তাব",
+    "ইউক্রেনে সহায়তা বন্ধ"
+   ],
+   "answer": 0,
+   "explanation": "সূত্রে বলা হয়েছে আন্তর্জাতিক আদালতের রায় মানতে মিয়ানমারের প্রতি আহ্বান জানানো হয়েছে।"
+  },
+  {
+   "q": "জাতিসংঘে কী হয়েছে?",
+   "options": [
+    "রোহিঙ্গা জেনোসাইড রায় প্রস্তাব",
+    "মিয়ানমার নিরাপত্তা পরিষদে উন্মুক্ত বৈঠক",
+    "আন্তর্জাতিক আদালতের রায়",
+    "ইউক্রেন সহায়তা বন্ধ"
+   ],
+   "answer": 1,
+   "explanation": "সূত্রে জাতিসংঘে প্রস্তাব গৃহীত হয়েছে এবং নিউইয়র্কে নিরাপত্তা পরিষদে বৈঠক হয়েছে।"
+  },
+  {
+   "q": "নিরাপত্তা নীতি ঘোষণায় Myanmar কী?",
+   "options": [
+    "সহ-অংশ",
+    "অংশগ্রহণকারী নয়",
+    "উদাহরণ",
+    "প্রত্যাখ্যান"
+   ],
+   "answer": 1,
+   "explanation": "Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war."
+  },
+  {
+   "q": "MH370 হওয়ার ১২ বছর পর তদন্ত কেন চলছে?",
+   "options": [
+    "Families cling to hope",
+    "Plane found",
+    "New variant",
+    "Ebola outbreak"
+   ],
+   "answer": 0,
+   "explanation": "The search for MH370 resumes as families cling to hope."
+  },
+  {
+   "q": "Hormuz-এ নামানো যুদ্ধবিমানটি কী ঘটনা?",
+   "options": [
+    "Friendly fire incident",
+    "Accidental missile strike",
+    "Weather emergency",
+    "Voluntary surrender"
+   ],
+   "answer": 0,
+   "explanation": "US military says it was a 'friendly fire' incident."
+  },
+  {
+   "q": "UN ২০২৭ সালের মদদ আকল্পনে কত মানুষ?",
+   "options": [
+    "148 million",
+    "13 million",
+    "41 million",
+    "148 thousand"
+   ],
+   "answer": 0,
+   "explanation": "The UN and its partners aim to reach 148 million people in 41 countries."
+  },
+  {
+   "q": "Former South African football star found murdered in Johannesburg - কে পরিণত?",
+   "options": [
+    "Mngomeni",
+    "Emmanuel Clase",
+    "Gadi Eisenkot",
+    "Thomas Begay"
+   ],
+   "answer": 0,
+   "explanation": "Mngomeni's wife raised the alarm on his disappearance."
+  },
+  {
+   "q": "MLB ‘spot-fixing’ trial-এ কে convicted?",
+   "options": [
+    "Emmanuel Clase",
+    "Gadi Eisenkot",
+    "Mngomeni",
+    "Thomas Begay"
+   ],
+   "answer": 0,
+   "explanation": "Emmanuel Clase was convicted over rigging of bets on baseball pitches."
+  }
+ ]
+}
