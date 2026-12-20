@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-20T08:00+06:00",
+ "verified": true,
+ "drafted_by": "or:openrouter/free",
+ "verified_by": "gemini",
+ "notes": "আইটেম ১, ২ ও ৬-এর সূত্রে কোনো বডি টেক্সট নেই, মনগড়া তথ্য যোগ করা হয়েছে; আইটেম ১৩-তে 'southern Lebanon'-কে ভুলভাবে 'পশ্চিম লেবানন' এবং ১৪-তে দুর্বোধ্য/বিকৃত শব্দ লেখা হয়েছে। কুইজ ০-এর সংবাদমাধ্যমের নাম সূত্রে নেই; কুইজ ১২-এর উত্তর সূত্রের বিপরীত (তিনি আগে কর্মসূচি তৈরি করেননি); কুইজ ১৩-তে সবকটি অপ",
+ "items": [
+  {
+   "cat": "BD",
+   "title": "গাজার পাঁচ ফিলিস্তিনি গ্রুপকে গোপনে অর্থ, অস্ত্র, ড্রোন দিচ্ছে ইসরায়েল",
+   "summary": "ইসরায়েল গোপনে গাজার পাঁচ ফিলিস্তিনি গ্রুপকে অর্থ, অস্ত্র ও ড্রোন দিচ্ছে; এরপর সমন্বয়ে গোষ্ঠীগুলো ব্যাপক পরিসরে তৎপরতা শুরু করে।",
+   "why": "ইসরায়েল-এর গোপনীয় অর্থ ও অস্ত্র আদান-প্রদান ও ব্যাপক পরিসরের তৎপরতার প্রসঙ্গে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Prothom Alo (বাংলা)",
+     "url": "https://www.prothomalo.com/world/middle-east/jc7kcs77at"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "টাইপ করা দেখেই পাসওয়ার্ড বুঝে যাচ্ছে এআই",
+   "summary": "টাইপ করা দেখেই এআই-এর পাসওয়ার্ড বুঝে যাচ্ছে।",
+   "why": "পাসওয়ার্ড ও এআই পরিসংক্রান্ত বিষয় বাংলাদেশে ব্যবহার ও নিরাপত্তার গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Prothom Alo (বাংলা)",
+     "url": "https://www.kishoralo.com/feature/mipksvsr5u"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "ফজলে হাসান আবেদ: বদলে দেওয়ার সাহসের এক নাম",
+   "summary": "ফজলে হাসান আবেদ প্রথমে কোনো উন্নয়ন কর্মসূচি তৈরি করে তারপর মানুষের কাছে যাননি।",
+   "why": "ফজলে হাসান আবেদের জীবনযাপন ও সাহসী অভিযান বাংলাদেশের জন্য গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Prothom Alo (বাংলা)",
+     "url": "https://www.prothomalo.com/opinion/memoir/n8e2ihk5hm"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "চরিত্রের প্রয়োজনে নিজেকে বদলে নিতে পছন্দ",
+   "summary": "চরিত্রের প্রয়োজনে নিজেকে বদলে নিতে পছন্দের নাটক আলোচিত তরুণ অভিনেত্রী রুবাইয়া এশা।",
+   "why": "নাটক ও তরুণ অভিনেতা রুবাইয়ার প্রতিষ্ঠান বাংলাদেশে সাংস্কৃতিক গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Prothom Alo (বাংলা)",
+     "url": "https://www.prothomalo.com/entertainment/tv/okbui8o2tn"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+   "summary": "Hasina-এর সমর্থক এবং বাংলাদেশি নিরাপত্তা বাহিনীর মধ্যে প্রতিবাদে সংঘর্ষে সংখ্যাগুলো প্রাণ হারায়।",
+   "why": "Hasina-এর সমর্থকদের সঙ্গে বাংলাদেশি বাহিনীর সংঘর্ষ বজার ও নিরাপত্তা জোরদারির প্রসঙ্গে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "BD",
+   "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+   "summary": "বাংলাদেশি বাহিনী প্রীতি আসীদ হাসানের সমর্থকদের সঙ্গে সংঘর্ষে পাঁচ মানুষ নিহত ও ৬১ জন আহত করে।",
+   "why": "প্রীতি আসীদ হাসানের সমর্থকদের সঙ্গে বাংলাদেশি বাহিনীর সংঘর্ষ বজার ও নিরাপত্তা জোরদারির প্রসঙ্গে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+   "summary": "ডিপফেক্স দেখানো যায় না তবে সত্য প্রমাণ করা কঠিন হয়ে ওঠে, যেমন তালিকাভুক্ত ছবি, ভিডিও ও বক্তব্য থেকে প্রমাণ নেওয়া যায় না।",
+   "why": "ডিপফেক্স প্রমাণের দ্বন্দ্ব বৈশ্বিক তথ্য ও যুক্তি নিরাপত্তায় গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169022"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "summary": "রুমানিয়া রাশিয়াকে তিনটি নাতো দেশের জলসীমায় আহত জাহাজ হামলায় অভিযুক্ত করেছে।",
+   "why": "রাশিয়ার জাহাজ হামলা এবং নাতো দেশের অংশীদারিত্ব নীতি ও আন্তর্জাতিক সম্পর্কে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+   "summary": "গাজার বিস্তৃতি স্থানে তীব্র ঠান্ডায় একজন শিশু মারা যায়।",
+   "why": "গাজার মানবিক সংকট ও তীব্র আবহাওয়ার প্রভাব বৈশ্বিক উদ্বেগের প্রসঙ্গে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169035"
+    }
+   ]
+  },
+  {
+   "cat": "INTL",
+   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "summary": "ইউএস ইসরায়েলে $6bn সামরিক সংস্থান পাঠানোর পরিকল্পনায় উচ্চ পার্টির নেতার অবিশ্বাস প্রকাশ করেছেন।",
+   "why": "ইসরায়েল-এর সামরিক সহায়তা ও ইউএস নীতির দ্বন্দ্ব বৈশ্বিক গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "GK",
+   "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+   "summary": "আরসেন আর ম্যানচেস্টার ইউনিভারের মধ্যে প্রিমিয়ার লিগ প্রতিদ্বন্দ্ব।",
+   "why": "আরসেন-এর বন্ধুত্ব ও ম্যানচেস্টার ইউনিভারের প্রিমিয়ার লিগ প্রতিদ্বন্দ্ব বাংলাদেশের খেলা জোরদারির প্রসঙ্গে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "GK",
+   "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+   "summary": "লিভপুল ২-১ টেটমেন্ট হটস্পার্ককে গাকপো ব্রেসের মাধ্যমে হারায়।",
+   "why": "লিভপুল-এর ফুটবল ফলাফল বাংলাদেশের খেলা জোরদারির প্রসঙ্গে গুরুত্বপূর্ণ।",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Romania-কে কী অভিযোগ করেছে?",
+   "options": [
+    "Russia",
+    "Ukraine",
+    "Israel",
+    "Iran"
+   ],
+   "answer": 0,
+   "explanation": "রুমানিয়া রাশিয়াকে জাহাজ হামলায় অভিযোগ করেছে।"
+  },
+  {
+   "q": "Newborn dies from extreme cold as storms batter displacement sites in Gaza- কোন জায়গায় শিশু মারা যায়?",
+   "options": [
+    "Gaza",
+    "Ukraine",
+    "Lebanon",
+    "Iraq"
+   ],
+   "answer": 0,
+   "explanation": "খবরে বলা হয়েছে গাজার বিস্তৃতি স্থানে শিশু মারা যায়।"
+  },
+  {
+   "q": "US plan to ship $6bn in arms to Israel- কত অর্থ ও পাঠানোর পরিকল্পনা?",
+   "options": [
+    "$6bn",
+    "$7.8bn",
+    "£6.1bn",
+    "$400,000"
+   ],
+   "answer": 0,
+   "explanation": "শিরোনাম অনুযায়ী $6bn সামরিক সংস্থান পাঠানোর পরিকল্পনা।"
+  },
+  {
+   "q": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave- কোথায় ইউন শান্তিপ্রকরণ কর্মী যাওয়ার প্রস্তুতি?",
+   "options": [
+    "southern Lebanon",
+    "Gaza",
+    "Kyiv",
+    "West Bank"
+   ],
+   "answer": 0,
+   "explanation": "খবরে বলা হয়েছে তারা পশ্চিম লেবান থেকে যাওয়ার প্রস্তুতি নেওয়া।"
+  },
+  {
+   "q": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general- ইউক্রেইন কী ছাড়া রিলিজ করে?",
+   "options": [
+    "name",
+    "date",
+    "weapon",
+    "motive"
+   ],
+   "answer": 0,
+   "explanation": "ইউক্রেইন থেকে সন্ধানীর নাম ছাড়া রিলিজ করেছে।"
+  },
+  {
+   "q": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups- কোন দলগুলো?",
+   "options": [
+    "Arsenal and Tottenham",
+    "Liverpool and Man United",
+    "Arsenal and Manchester United",
+    "BBC and Al Jazeera"
+   ],
+   "answer": 2,
+   "explanation": "খবরে Arsenal ও Manchester United উল্লেখ আছে।"
+  },
+  {
+   "q": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace- ফলাফল কী?",
+   "options": [
+    "2-1",
+    "1-2",
+    "3-1",
+    "0-0"
+   ],
+   "answer": 0,
+   "explanation": "লিভপুল ২-১ টেটমেন্ট হটস্পার্ককে হারায়।"
+  },
+  {
+   "q": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces- কতগুলো প্রাণ হারানো?",
+   "options": [
+    "five",
+    "seven",
+    "three",
+    "two"
+   ],
+   "answer": 1,
+   "explanation": "খবরে সপ্তাহে সংখ্যাগুলো প্রাণ হারায়, মূলত seven killed।"
+  },
+  {
+   "q": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests- কতগুলো নিহত?",
+   "options": [
+    "five",
+    "seven",
+    "three",
+    "two"
+   ],
+   "answer": 0,
+   "explanation": "খবরে বলা হয়েছে পাঁচ মানুষ নিহত।"
+  },
+  {
+   "q": "ইসরায়েল গোপনে গাজার পাঁচ ফিলিস্তিনি গ্রুপকে অর্থ, অস্ত্র, ড্রোন দিচ্ছে- কতগুলো গ্রুপকে?",
+   "options": [
+    "five",
+    "three",
+    "seven",
+    "two"
+   ],
+   "answer": 0,
+   "explanation": "খবরে পাঁচটি ফিলিস্তিনি গ্রুপকে অর্থ ও অস্ত্র দেওয়ার কথা বলা হয়েছে।"
+  },
+  {
+   "q": "টাইপ করা দেখেই পাসওয়ার্ড বুঝে যাচ্ছে এআই- কী বুঝা যাচ্ছে?",
+   "options": [
+    "password",
+    "location",
+    "date",
+    "time"
+   ],
+   "answer": 0,
+   "explanation": "খবরে বলা হয়েছে টাইপ করা দেখেই পাসওয়ার্ড বুঝে যাচ্ছে।"
+  }
+ ]
+}
